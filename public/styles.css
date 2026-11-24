@@ -48,15 +48,28 @@ a {
 
 .brand {
   display: inline-flex;
-  flex-direction: column;
-  line-height: 0.84;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
 }
 
-.brand-main {
-  font-family: "Bree Serif", serif;
+.brand-mark {
+  width: clamp(34px, 3.2vw, 44px);
+  height: auto;
+  flex: none;
+}
+
+.brand-text {
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--text);
+}
+
+.brand-accent {
   color: var(--brand);
-  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
-  font-style: italic;
 }
 
 .nav-links {

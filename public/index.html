@@ -11,17 +11,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Manrope:wght@400;500;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" type="image/svg+xml" href="./assets/logo-mark.svg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <header class="hero" id="top">
       <nav class="nav">
-        <a class="brand" href="#top">
-          <span class="brand-main">Digital</span>
-          <span class="brand-main">Pier</span>
+        <a class="brand" href="#top" aria-label="Digital Pier home">
+          <img class="brand-mark" src="./assets/logo-mark.svg" alt="" width="40" height="40" />
+          <span class="brand-text">Digital<span class="brand-accent">Pier</span></span>
         </a>
         <button
           class="nav-toggle"
@@ -173,7 +174,7 @@
           </label>
           <div class="full form-row">
             <button class="btn btn-primary" type="submit">Send Message</button>
-            <a class="btn btn-secondary" href="mailto:rick.lowe@digitalpier.dev"
+            <a class="btn btn-secondary" href="mailto:rick@digital-pier.com"
               >Email Directly</a
             >
           </div>
