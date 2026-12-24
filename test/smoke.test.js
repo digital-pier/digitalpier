@@ -4,6 +4,7 @@ const { test, before, after } = require("node:test");
 const assert = require("node:assert/strict");
 const { spawn } = require("node:child_process");
 const path = require("node:path");
+const http = require("node:http");
 
 const PORT = 3999;
 const BASE = `http://127.0.0.1:${PORT}`;
@@ -85,6 +86,29 @@ test("unknown API routes return JSON 404", async () => {
   const res = await fetch(BASE + "/api/nope");
   assert.equal(res.status, 404);
   assert.equal((await res.json()).ok, false);
+});
+
+// fetch() won't let us set the Host header, so use node:http for these.
+function getWithHost(urlPath, host) {
+  return new Promise((resolve, reject) => {
+    http
+      .get({ host: "127.0.0.1", port: PORT, path: urlPath, headers: { Host: host } }, (res) => {
+        res.resume();
+        resolve(res);
+      })
+      .on("error", reject);
+  });
+}
+
+test("www redirects permanently to the main domain, keeping the path", async () => {
+  const res = await getWithHost("/llms.txt?ref=test", "www.digital-pier.com");
+  assert.equal(res.statusCode, 301);
+  assert.equal(res.headers.location, "https://digital-pier.com/llms.txt?ref=test");
+});
+
+test("main domain is not redirected", async () => {
+  const res = await getWithHost("/", "digital-pier.com");
+  assert.equal(res.statusCode, 200);
 });
 
 test("contact form rejects empty submissions", async () => {
