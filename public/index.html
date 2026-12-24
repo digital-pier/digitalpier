@@ -8,6 +8,17 @@
       name="description"
       content="Digital Pier builds AI agents that handle your inbox, scheduling, quotes and books, and helps your business show up when customers ask ChatGPT, Gemini or Perplexity."
     />
+    <link rel="canonical" href="https://digital-pier.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Digital Pier" />
+    <meta property="og:url" content="https://digital-pier.com/" />
+    <meta property="og:title" content="Digital Pier | AI Agents &amp; Answer Engine Optimization (AEO)" />
+    <meta
+      property="og:description"
+      content="AI agents that handle your inbox, scheduling, quotes and books, plus answer engine optimization so customers find you in ChatGPT, Gemini and Perplexity."
+    />
+    <meta property="og:image" content="https://digital-pier.com/assets/pier-circle.png" />
+    <meta name="twitter:card" content="summary" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,18 +32,55 @@
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "WebSite",
+            "@id": "https://digital-pier.com/#website",
+            "url": "https://digital-pier.com/",
+            "name": "Digital Pier",
+            "publisher": {
+              "@id": "https://digital-pier.com/#business"
+            },
+            "inLanguage": "en-US"
+          },
+          {
             "@type": "ProfessionalService",
             "@id": "https://digital-pier.com/#business",
             "name": "Digital Pier",
+            "legalName": "Digital Pier LLC",
             "url": "https://digital-pier.com/",
             "email": "rick@digital-pier.com",
-            "logo": "https://digital-pier.com/assets/logo-mark.svg",
-            "description": "Digital Pier builds AI agents for businesses and provides answer engine optimization (AEO), custom websites and web apps.",
+            "logo": "https://digital-pier.com/assets/logo-mark.png",
+            "description": "Digital Pier builds AI agents for businesses and provides answer engine optimization (AEO), custom websites, and web apps.",
+            "founder": {
+              "@type": "Person",
+              "name": "Rick Lowe",
+              "@id": "https://digital-pier.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Lorain",
+              "addressRegion": "OH",
+              "addressCountry": "US"
+            },
+            "sameAs": [
+              "https://www.google.com/search?kgmid=/g/11z0wgxct6"
+            ],
+            "areaServed": [
+              {
+                "@type": "AdministrativeArea",
+                "name": "Northeast Ohio"
+              },
+              {
+                "@type": "Country",
+                "name": "United States"
+              }
+            ],
             "knowsAbout": [
               "AI agents",
               "Answer engine optimization",
               "Business automation",
-              "Web development"
+              "Web development",
+              "Legacy website modernization",
+              "Small business website enhancement"
             ],
             "makesOffer": [
               {
@@ -64,6 +112,15 @@
           {
             "@type": "FAQPage",
             "@id": "https://digital-pier.com/#faq",
+            "url": "https://digital-pier.com/",
+            "name": "Digital Pier | AI Agents & Answer Engine Optimization (AEO)",
+            "isPartOf": {
+              "@id": "https://digital-pier.com/#website"
+            },
+            "about": {
+              "@id": "https://digital-pier.com/#business"
+            },
+            "inLanguage": "en-US",
             "mainEntity": [
               {
                 "@type": "Question",

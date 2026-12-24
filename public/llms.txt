@@ -1,0 +1,24 @@
+# Digital Pier LLC
+
+> Digital Pier builds AI agents for small and local businesses and provides answer engine optimization (AEO), so businesses show up when customers ask ChatGPT, Gemini, Perplexity or Google's AI Overviews who to hire. Based in Lorain, Ohio, serving Northeast Ohio and clients across the United States. Digital Pier also builds custom websites and web apps.
+
+## Services
+
+- [AI agents](https://digital-pier.com/#agents): Custom AI agents that each handle one job (inbox triage, scheduling, marketing, finance and estimating), coordinated by a chief of staff agent that sends the owner one weekly summary. Agents work with tools the business already uses, such as email, Slack, calendars, job software, QuickBooks and price sheets. Customer messages, posts and orders wait for the owner's approval.
+- [Answer engine optimization (AEO)](https://digital-pier.com/#aeo): Checks which businesses the major AI tools name today for a customer's questions, writes pages that answer those questions plainly, adds structured data and fixes technical blockers, makes business details consistent across the web, and tracks how often the business appears over time.
+- [Websites and web apps](https://digital-pier.com/#websites): Custom websites and web apps, and modernization of older sites.
+
+## How it works
+
+- [Process](https://digital-pier.com/#process): 1) Find the task or AI visibility gap most worth fixing first. 2) Build it with the client, testing on real examples and agreeing on what needs approval. 3) Launch, tune from feedback and add the next agent when the client is ready.
+
+## FAQ
+
+- [Common questions](https://digital-pier.com/#faq): What an AI agent is, what AEO is and how it differs from SEO, whether agents act without approval (they don't unless the owner decides they should), whether existing software must be replaced (usually not), and whether AI recommendations can be guaranteed (they can't; Digital Pier improves what AI tools rely on and tracks results).
+
+## Contact
+
+- Website: https://digital-pier.com
+- Email: rick@digital-pier.com
+- Contact form: https://digital-pier.com/#contact
+- Location: Lorain, OH (serving Northeast Ohio and remote clients across the US)

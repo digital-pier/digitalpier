@@ -144,8 +144,32 @@ app.post("/api/contact", async (req, res) => {
   }
 });
 
-app.get("*", (req, res) => {
-  res.sendFile(path.join(__dirname, "public", "index.html"));
+// Anything not served above is a real 404, so search engines don't index
+// stray URLs as copies of the homepage. express.static already serves "/".
+const NOT_FOUND_HTML = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found | Digital Pier</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/logo-mark.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="section" style="min-height: 60vh; text-align: center">
+      <h1>Page not found</h1>
+      <p>That page doesn’t exist. It may have moved, or the link may be mistyped.</p>
+      <p><a class="btn btn-primary" href="/">Go to the homepage</a></p>
+    </main>
+  </body>
+</html>`;
+
+app.use((req, res) => {
+  if (req.path.startsWith("/api/")) {
+    return res.status(404).json({ ok: false, message: "Not found." });
+  }
+  res.status(404).type("html").send(NOT_FOUND_HTML);
 });
 
 const missingSmtpAtBoot = missingSmtpConfig();

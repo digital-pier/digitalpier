@@ -1,2 +1,16 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+
+# AI search and answer crawlers. Listed explicitly so the intent is clear.
+# A crawler that matches a named group ignores the * group, so /api/ is repeated here.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+
+Sitemap: https://digital-pier.com/sitemap.xml
