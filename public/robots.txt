@@ -13,4 +13,4 @@ User-agent: Applebot-Extended
 Allow: /
 Disallow: /api/
 
-Sitemap: https://digital-pier.com/sitemap.xml
+Sitemap: https://digitalpierohio.com/sitemap.xml
