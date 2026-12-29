@@ -66,7 +66,7 @@ test("robots.txt, sitemap.xml and llms.txt are served", async () => {
 
   const llms = await fetch(BASE + "/llms.txt");
   assert.equal(llms.status, 200);
-  assert.match(await llms.text(), /rick@digital-pier\.com/);
+  assert.match(await llms.text(), /info@digitalpierohio\.com/);
 });
 
 test("images referenced in meta tags and schema exist", async () => {

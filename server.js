@@ -134,7 +134,7 @@ app.post("/api/contact", async (req, res) => {
     );
     return res.status(500).json({
       ok: false,
-      message: "Email is temporarily unavailable. Please email rick@digital-pier.com."
+      message: "Email is temporarily unavailable. Please email info@digitalpierohio.com."
     });
   }
 
@@ -148,7 +148,7 @@ app.post("/api/contact", async (req, res) => {
     console.error("Contact form send failed:", error.message);
     return res.status(500).json({
       ok: false,
-      message: "Unable to send right now. Please email rick@digital-pier.com."
+      message: "Unable to send right now. Please email info@digitalpierohio.com."
     });
   }
 });
