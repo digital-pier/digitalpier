@@ -32,7 +32,7 @@ test("homepage loads", async () => {
   const res = await fetch(BASE + "/");
   assert.equal(res.status, 200);
   const html = await res.text();
-  assert.match(html, /<link rel="canonical" href="https:\/\/digital-pier\.com\/" \/>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/digitalpierohio\.com\/" \/>/);
   assert.match(html, /<meta property="og:image"/);
 });
 
@@ -57,12 +57,12 @@ test("JSON-LD is valid and matches the visible FAQ", async () => {
 test("robots.txt, sitemap.xml and llms.txt are served", async () => {
   const robots = await fetch(BASE + "/robots.txt");
   assert.equal(robots.status, 200);
-  assert.match(await robots.text(), /Sitemap: https:\/\/digital-pier\.com\/sitemap\.xml/);
+  assert.match(await robots.text(), /Sitemap: https:\/\/digitalpierohio\.com\/sitemap\.xml/);
 
   const sitemap = await fetch(BASE + "/sitemap.xml");
   assert.equal(sitemap.status, 200);
   assert.match(sitemap.headers.get("content-type"), /xml/);
-  assert.match(await sitemap.text(), /<loc>https:\/\/digital-pier\.com\/<\/loc>/);
+  assert.match(await sitemap.text(), /<loc>https:\/\/digitalpierohio\.com\/<\/loc>/);
 
   const llms = await fetch(BASE + "/llms.txt");
   assert.equal(llms.status, 200);
@@ -101,13 +101,13 @@ function getWithHost(urlPath, host) {
 }
 
 test("www redirects permanently to the main domain, keeping the path", async () => {
-  const res = await getWithHost("/llms.txt?ref=test", "www.digital-pier.com");
+  const res = await getWithHost("/llms.txt?ref=test", "www.digitalpierohio.com");
   assert.equal(res.statusCode, 301);
-  assert.equal(res.headers.location, "https://digital-pier.com/llms.txt?ref=test");
+  assert.equal(res.headers.location, "https://digitalpierohio.com/llms.txt?ref=test");
 });
 
 test("main domain is not redirected", async () => {
-  const res = await getWithHost("/", "digital-pier.com");
+  const res = await getWithHost("/", "digitalpierohio.com");
   assert.equal(res.statusCode, 200);
 });
 

@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.set("trust proxy", 1);
 
-// Send www.digital-pier.com to the main domain so search engines see one site.
+// Send www.digitalpierohio.com to the main domain so search engines see one site.
 // Hostinger's redirect tool can't do this for a Node.js app.
 app.use((req, res, next) => {
   if (req.hostname && req.hostname.startsWith("www.")) {
